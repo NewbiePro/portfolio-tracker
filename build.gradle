@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.portfolio.tracker'
+version = '0.0.1'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(8)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+ext {
+    // Dependency versions
+    springVersion = '5.3.30'
+    h2Version = '2.2.224'
+}
+
+
+dependencies {
+    // Spring
+    implementation "org.springframework:spring-context:${springVersion}"
+    implementation "org.springframework:spring-core:${springVersion}"
+    implementation "org.springframework:spring-beans:${springVersion}"
+    implementation "org.springframework:spring-jdbc:${springVersion}"
+
+    // H2
+    implementation "com.h2database:h2:${h2Version}"
+}

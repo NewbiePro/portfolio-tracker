@@ -1,0 +1,33 @@
+INSERT INTO STOCK (TICKER, NAME)
+VALUES
+    ('AAPL', 'Apple Inc.'),
+    ('TELSA', 'Tesla, Inc.'),
+    ('MSFT', 'Microsoft Corporation'),
+    ('GOOGL', 'Alphabet Inc.'),
+    ('AMZN', 'Amazon.com, Inc.');
+
+-- Insert options for AAPL and TELSA
+INSERT INTO OPTION (TICKER, NAME, UNDERLYING_TICKER, TYPE, STRIKE, MATURITY)
+VALUES
+    ('AAPL-OCT-2026-110-C', 'Apple Oct 2026 110 Call', 'AAPL', 1, 110.00, '2026-10-30'),
+    ('AAPL-OCT-2026-110-P', 'Apple Oct 2026 110 Put',  'AAPL', 2, 110.00, '2026-10-30'),
+    ('TELSA-NOV-2026-400-C', 'Tesla Nov 2026 400 Call', 'TELSA', 1, 400.00, '2026-11-20'),
+    ('TELSA-DEC-2026-400-P', 'Tesla Dec 2026 400 Put',  'TELSA', 2, 400.00, '2026-12-18');
+
+-- Insert options for MSFT
+INSERT INTO OPTION (TICKER, NAME, UNDERLYING_TICKER, TYPE, STRIKE, MATURITY)
+VALUES
+    ('MSFT-JAN-2027-250-C', 'Microsoft Jan 2027 250 Call', 'MSFT', 1, 250.00, '2027-01-21'),
+    ('MSFT-JAN-2027-250-P', 'Microsoft Jan 2027 250 Put',  'MSFT', 2, 250.00, '2027-01-21');
+
+-- Insert options for GOOGL
+INSERT INTO OPTION (TICKER, NAME, UNDERLYING_TICKER, TYPE, STRIKE, MATURITY)
+VALUES
+    ('GOOGL-MAR-2027-1500-C', 'Alphabet Mar 2027 1500 Call', 'GOOGL', 1, 1500.00, '2027-03-17'),
+    ('GOOGL-MAR-2027-1500-P', 'Alphabet Mar 2027 1500 Put',  'GOOGL', 2, 1500.00, '2027-03-17');
+
+-- Insert options for AMZN
+INSERT INTO OPTION (TICKER, NAME, UNDERLYING_TICKER, TYPE, STRIKE, MATURITY)
+VALUES
+    ('AMZN-JUN-2027-3500-C', 'Amazon Jun 2027 3500 Call', 'AMZN', 1, 3500.00, '2027-06-18'),
+    ('AMZN-JUN-2027-3500-P', 'Amazon Jun 2027 3500 Put',  'AMZN', 2, 3500.00, '2027-06-18');
